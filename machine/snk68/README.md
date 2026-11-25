@@ -43,8 +43,8 @@ src="docs/images/ikari3/ikari3_main_pcb_bottom.png" width="40%"></a><br>
 | Sprite #1 RAM | N15 | D3462C-12LL (8k x 8bit) |
 | Sprite #2 RAM | P15 | D3462C-12LL (8k x 8bit) |
 | Sprite #3 RAM | R15 | D3462C-12LL (8k x 8bit) |
-| Work RAM Lower | C7 | D3462C-12LL (2k x 8bit) |
-| Work RAM Upper | C13 | D3464C-12LL (2k x 8bit) |
+| Work RAM Lower | C13 | D3462C-12LL (2k x 8bit) |
+| Work RAM Upper | C7 | D3464C-12LL (2k x 8bit) |
 
 #### Manual
 [Ikari III Manual](docs/ikari3_manual.pdf)

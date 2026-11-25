@@ -12,11 +12,11 @@ debug_hardware_menu:
 		rts
 
 ram_find_palette_low:
-		lea	PALETTE_BASE + PALETTE_ENTRY_SIZE, a0
+		lea	PALETTE_BASE + PALETTE_ENTRY_SIZE + 1, a0
 		jmp	ram_find
 
 ram_find_palette_high:
-		lea	PALETTE_BASE + PALETTE_ENTRY_SIZE + 1, a0
+		lea	PALETTE_BASE + PALETTE_ENTRY_SIZE, a0
 		jmp	ram_find
 
 ram_find_sprite_byte_1:
@@ -32,19 +32,19 @@ ram_find_sprite_byte_3:
 		jmp	ram_find
 
 ram_find_tile_low:
-		lea	TILE_BASE, a0
-		jmp	ram_find
-
-ram_find_tile_high:
 		lea	TILE_BASE + 1, a0
 		jmp	ram_find
 
+ram_find_tile_high:
+		lea	TILE_BASE, a0
+		jmp	ram_find
+
 ram_find_work_low:
-		lea	r_work_ram, a0
+		lea	r_work_ram + 1, a0
 		jmp	ram_find
 
 ram_find_work_high:
-		lea	r_work_ram + 1, a0
+		lea	r_work_ram, a0
 		jmp	ram_find
 
 	section data

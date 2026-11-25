@@ -106,8 +106,8 @@ $(WORK_DIR):
 .PHONY: src/version.asm
 
 onerom: $(WORK_DIR)/$(MAD_NAME).bin
-	onerom program --plugin usb --slot file=$(BUILD_DIR)/$(ROMA),type=$(ROM_TYPE) --serial 21672561F6E17DDF
-	onerom program --plugin usb --slot file=$(BUILD_DIR)/$(ROMB),type=$(ROM_TYPE) --serial 4CD2106FCF449E19
+	onerom program --plugin usb --slot file=$(BUILD_DIR)/$(ROMA),type=$(ROM_TYPE) --serial mad32-1 --serial-override mad32-1
+	onerom program --plugin usb --slot file=$(BUILD_DIR)/$(ROMB),type=$(ROM_TYPE) --serial mad32-2 --serial-override mad32-2
 
 clean:
 	rm -fr $(BUILD_DIR)
