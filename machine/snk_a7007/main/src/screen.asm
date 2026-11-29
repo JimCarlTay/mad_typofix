@@ -12,12 +12,12 @@ screen_init_dsub:
 		RS_SI_PALETTE_SETUP
 		; background color ($ffe)
 
-		SEEK_XY	5, 0
+		SEEK_XY	3, 0
 		lea	d_str_version, a0
 		DSUB	print_string
 
 		SEEK_XY	0, 1
-		move.l	#$82, d0
+		move.l	#CHAR_HEADER_DASH, d0
 		moveq	#SCREEN_NUM_COLUMNS, d1
 		DSUB	print_char_repeat
 

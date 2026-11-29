@@ -153,9 +153,10 @@ Support boards
 ### Rygar (rygar)
 ![rygar](machine/rygar/docs/images/mad_rygar_main_menu.png)
 
-### SNK68-based games
-![snk68](machine/snk68/docs/images/mad_snk68_main_menu.png)<br>
+### SNK A7007 PCB-based games
+![snk a7007](machine/snk_a7007/docs/images/mad_snk_a7007_main_menu.png)<br>
 **Ikari III (ikari3)**<br>
+**Street Smart Version 1** (streetsm1)<br>
 
 ### Teenage Mutant Ninja Turtles (tmnt)
 ![tmnt](machine/tmnt/docs/images/mad_tmnt_main_menu.png)

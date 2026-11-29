@@ -1,11 +1,14 @@
-# SNK68 Hardware
+# SNK A7007 Hardware
 
 - [MAD Pictures](#mad-pictures)
 - [PCBs / ROM sets](#pcbs--rom-sets)
   - [Ikari III (ikari3)](#ikari-iii-ikari3)
     - [MAD Eprom](#mad-eprom)
-    - [RAM Locations](#ram-locations)
     - [Manual](#manual)
+  - [Street Smart (version 1, streetsm1)](#street-smart-version-1-streetsm1)
+    - [MAD Eprom](#mad-eprom-1)
+    - [Manual](#manual-1)
+  - [RAM Locations](#ram-locations)
 - [Errors/Error Codes](#errorserror-codes)
   - [Main CPU](#main-cpu)
   - [Sound CPU](#sound-cpu)
@@ -14,9 +17,9 @@
 - [MAME vs Hardware](#mame-vs-hardware)
 
 ## MAD Pictures
-![mad snk68 main menu](docs/images/mad_snk68_main_menu.png)
-![mad snk68 tile viewer](docs/images/mad_snk68_tile_viewer.png)
-![mad snk68 sprite viewer](docs/images/mad_snk68_sprite_viewer.png)
+![mad snk a7007 main menu](docs/images/mad_snk_a7007_main_menu.png)
+![mad snk a7007 tile viewer](docs/images/mad_snk_a7007_tile_viewer.png)
+![mad snk a7007 sprite viewer](docs/images/mad_snk_a7007_sprite_viewer.png)
 
 ## PCBs / ROM sets
 ### Ikari III (ikari3)
@@ -29,10 +32,29 @@ src="docs/images/ikari3/ikari3_main_pcb_bottom.png" width="40%"></a><br>
 #### MAD Eprom
 | Diag | Eprom Type | Location |
 | ---- | ---------- | ----------- |
-| Main | 27c301 | ik3-2-ver1.c10 @ C10<br>ik3-3-ver1.c9 @ C9 |
-| Sound | 27c512 | ik3-5.16d @ D16 |
+| Main | 27c301 | ik3-2-ver1.c9 @ C9<br>ik3-3-ver1.c10 @ C10 |
+| Sound | 27c512 | ik3-5.16d @ C16 |
 
-#### RAM Locations
+#### Manual
+[Ikari III Manual](docs/ikari3_manual.pdf)
+
+### Street Smart (version 1, streetsm1)
+<a href="docs/images/streetsm1/streetsm1_cpu_pcb_top.png"><img src="docs/images/streetsm1/streetsm1_main_pcb_top.png" width="40%"></a>
+<a href="docs/images/streetsm1/streetsm1_main_pcb_bottom.png"><img
+src="docs/images/streetsm1/streetsm1_main_pcb_bottom.png" width="40%"></a><br>
+<a href="docs/images/streetsm1/streetsm1_rom_pcb_top.png"><img src="docs/images/streetsm1/streetsm1_rom_pcb_top.png" width="40%"></a>
+<a href="docs/images/streetsm1/streetsm1_rom_pcb_bottom.png"><img src="docs/images/streetsm1/streetsm1_rom_pcb_bottom.png" width="40%"></a>
+
+#### MAD Eprom
+| Diag | Eprom Type | Location |
+| ---- | ---------- | ----------- |
+| Main | 27c301 | s2-1ver1.9c @ C9<br>s2-2ver1.10c @ C10 |
+| Sound | 27c512 | s2-5.16c @ C16 |
+
+#### Manual
+[Street Smart Manual](docs/streetsm_manual.pdf)
+
+### RAM Locations
 | RAM | Location | Type |
 | -------- | :------- | ----- |
 | Tile RAM Lower | J15 | UM6116-2 (2k x 8bit) |
@@ -45,9 +67,6 @@ src="docs/images/ikari3/ikari3_main_pcb_bottom.png" width="40%"></a><br>
 | Sprite #3 RAM | R15 | D3462C-12LL (8k x 8bit) |
 | Work RAM Lower | C13 | D3462C-12LL (2k x 8bit) |
 | Work RAM Upper | C7 | D3464C-12LL (2k x 8bit) |
-
-#### Manual
-[Ikari III Manual](docs/ikari3_manual.pdf)
 
 ## Errors/Error Codes
 The main CPU and sound CPU MAD rom should be used independently from each

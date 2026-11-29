@@ -17,6 +17,8 @@ _start:
 		DELAY	#$fff
 		move.b	#SOUND_NUM_START, REG_SOUND
 
+		move.b	#$0, REG_INPUT_CTRL
+
 		DSUB_MODE_PSUB
 
 		PSUB	screen_init

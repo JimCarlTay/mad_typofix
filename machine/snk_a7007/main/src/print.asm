@@ -135,7 +135,7 @@ print_string_dsub:
 	.loop_next_char:
 		cmp.b	#'-', d0
 		bne	.not_dash
-		move.b	#$6c, d0
+		move.b	#CHAR_DASH, d0
 
 	.not_dash:
 		move.w	d0, (a6)

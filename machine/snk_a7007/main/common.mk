@@ -1,4 +1,4 @@
-MAD_NAME=mad_snk68
+MAD_NAME=mad_snk_a7007
 BUILD_DIR=build/$(ROMSET)
 OBJ_DIR=$(BUILD_DIR)/obj
 WORK_DIR=$(BUILD_DIR)/work
@@ -90,7 +90,7 @@ include/error_codes.inc: include/error_codes.cfg
 	../../../util/gen-error-codes-markdown-table -i include/error_codes.inc -i ../../../common/cpu/68000/include/error_codes.inc -c 68000 -t main -m ../README.md
 
 src/version.asm:
-	../../../util/gen-version-asm-file -m SNK68 -r $(ROMSET) -i ../../../common/global/src/version.asm.in -o src/version.asm
+	../../../util/gen-version-asm-file -m "SNK A7007" -r $(ROMSET) -i ../../../common/global/src/version.asm.in -o src/version.asm
 
 $(OBJ_DIR)/%.o: src/%.asm $(INCS)
 	@[ -d "$(@D)" ] || $(MKDIR) -p "$(@D)"
